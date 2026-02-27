@@ -1,0 +1,17 @@
+[
+  {
+    "title": "spiderman",
+    "genre": "action",
+    "rating": 10.0
+  },
+  {
+    "title": "spiderman 2",
+    "genre": "action",
+    "rating": 9.0
+  },
+  {
+    "title": "batman begins",
+    "genre": "action",
+    "rating": 10.0
+  }
+]
